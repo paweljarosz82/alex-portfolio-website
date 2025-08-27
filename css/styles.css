@@ -201,10 +201,10 @@ footer {
 
 /* Responsive Design */
 
-/* Smartphones (max-width: 480px) */
+/* Smartphones (max-width: 768px) */
 @media (max-width: 768px) {
     body {
-        font-size: 1em;
+        font-size: 1.6em;
     }
 
     header {
