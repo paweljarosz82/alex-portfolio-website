@@ -1,0 +1,16 @@
+Mainly helped me by shaping the structure and polish of the project, keeping both the developer’s workflow and the user’s experience in mind.
+
+Key ways Copilot contributed
+
+- Design guidance: Suggested layout patterns, color usage, and typography choices so the portfolio felt professional yet personal.
+
+- Technical scaffolding: Helped set up project structure (components, routing, reusable UI blocks) to keep code clean and maintainable.
+
+- Content shaping: Offered drafts for intro sections, project descriptions, and call-to-action lines—so Alex’s voice came through clearly.
+
+- Polish & refinement: We iterated on details like spacing, animations, and accessibility touches to give the portfolio a more finished, modern edge.
+
+
+Overall impact
+
+The end result was a portfolio that didn’t just show projects, but told a cohesive story about Alex’s style and skills—framed in a way that stands out to potential employers or collaborators.
