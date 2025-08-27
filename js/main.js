@@ -1,12 +1,12 @@
 // Load header from external file
 async function getHeaderAndFooter() {
-    const responseHeader = await fetch('/sections/header.html');
+    const responseHeader = await fetch('/alex-portfolio-website/sections/header.html');
     if (!responseHeader.ok) throw new Error('Failed to load header');
     const dataHeader = await responseHeader.text();
     const containerHeader = document.getElementById('header-container');
     if (containerHeader) containerHeader.innerHTML = dataHeader;
 
-    const responseFooter = await fetch('/sections/footer.html');
+    const responseFooter = await fetch('/alex-portfolio-website/sections/footer.html');
     if (!responseFooter.ok) throw new Error('Failed to load footer');
     const dataFooter = await responseFooter.text();
     const containerFooter = document.getElementById('footer-container');
